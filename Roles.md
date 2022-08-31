@@ -1,6 +1,6 @@
-ROLES
-Team Lead :crown:: Lynn
-Full Stack Developer :fire: : Lynn, Joshua , Yi Xuan , Shamita
-QA Engineer :ladybug:  :star-struck: : Yi Xuan, Joshua
-UI/UX Designer :art: : Shamita, Lynn
-Tech Lead   :keyboard:  : Joshua
+ROLES <br>
+Team Lead: Lynn <br>
+Full Stack Developer: Lynn, Joshua , Yi Xuan , Shamita <br>
+QA Engineer: Yi Xuan, Joshua <br>
+UI/UX Designer: Shamita, Lynn <br>
+Tech Lead: Joshua <br>
